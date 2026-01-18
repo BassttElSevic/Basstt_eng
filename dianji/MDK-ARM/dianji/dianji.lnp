@@ -1,0 +1,26 @@
+--cpu=Cortex-M4.fp.sp
+"dianji\startup_stm32f407xx.o"
+"dianji\main.o"
+"dianji\gpio.o"
+"dianji\can.o"
+"dianji\stm32f4xx_it.o"
+"dianji\stm32f4xx_hal_msp.o"
+"dianji\stm32f4xx_hal_can.o"
+"dianji\stm32f4xx_hal_rcc.o"
+"dianji\stm32f4xx_hal_rcc_ex.o"
+"dianji\stm32f4xx_hal_flash.o"
+"dianji\stm32f4xx_hal_flash_ex.o"
+"dianji\stm32f4xx_hal_flash_ramfunc.o"
+"dianji\stm32f4xx_hal_gpio.o"
+"dianji\stm32f4xx_hal_dma_ex.o"
+"dianji\stm32f4xx_hal_dma.o"
+"dianji\stm32f4xx_hal_pwr.o"
+"dianji\stm32f4xx_hal_pwr_ex.o"
+"dianji\stm32f4xx_hal_cortex.o"
+"dianji\stm32f4xx_hal.o"
+"dianji\stm32f4xx_hal_exti.o"
+"dianji\system_stm32f4xx.o"
+--strict --scatter "dianji\dianji.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "dianji.map" -o dianji\dianji.axf

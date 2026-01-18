@@ -1,0 +1,26 @@
+--cpu Cortex-M3
+"guangming\startup_stm32f103xe.o"
+"guangming\main.o"
+"guangming\gpio.o"
+"guangming\i2c.o"
+"guangming\usart.o"
+"guangming\stm32f1xx_it.o"
+"guangming\stm32f1xx_hal_msp.o"
+"guangming\stm32f1xx_hal_gpio_ex.o"
+"guangming\stm32f1xx_hal_i2c.o"
+"guangming\stm32f1xx_hal.o"
+"guangming\stm32f1xx_hal_rcc.o"
+"guangming\stm32f1xx_hal_rcc_ex.o"
+"guangming\stm32f1xx_hal_gpio.o"
+"guangming\stm32f1xx_hal_dma.o"
+"guangming\stm32f1xx_hal_cortex.o"
+"guangming\stm32f1xx_hal_pwr.o"
+"guangming\stm32f1xx_hal_flash.o"
+"guangming\stm32f1xx_hal_flash_ex.o"
+"guangming\stm32f1xx_hal_exti.o"
+"guangming\stm32f1xx_hal_uart.o"
+"guangming\system_stm32f1xx.o"
+--strict --scatter "guangming\guangming.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list "guangming.map" -o guangming\guangming.axf
